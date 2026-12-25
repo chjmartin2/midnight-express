@@ -1,7 +1,0 @@
-/build/
-/release/
-__pycache__/
-*.pyc
-*.rom
-*.mid
-*.wav

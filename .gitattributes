@@ -1,5 +1,0 @@
-* text=auto eol=lf
-*.png binary
-*.CMD text eol=crlf
-*.TXT text eol=crlf
-*.CONF text eol=crlf
